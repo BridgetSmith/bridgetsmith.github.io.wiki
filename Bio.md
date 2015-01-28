@@ -5,9 +5,9 @@
 I am a wife, mother, student and artist living in Spokane, Washington.  I am currently a student at Eastern Washington University studying Visual Communication Design.
 
 ## Education:
-##### University of Iowa
+### University of Iowa
       1989-1995 Earned a BA in Art and Religion
-##### Eastern Washington University
+### Eastern Washington University
       2015-Present Pursuing a BA in Visual Communication Design
 
 ## Work:
@@ -19,9 +19,9 @@ I am a wife, mother, student and artist living in Spokane, Washington.  I am cur
 I am skilled as a calligrapher and am proficient in several lettering styles, including Italic, Spencerian Script, English Roundhand as well as various non traditional and gestural styles.  I love working with clients to help find the perfect lettering style for their project, wether it's envelopes for their upcoming wedding or a special verse or text for a loved one.
 
 ## Contact:
-##### Website:
+### Website:
 [BridgetSmithCalligraphy.com](http://bridgetsmithcalligraphy.com/)
-##### Phone:
+### Phone:
 (509)991-5784
 
 
